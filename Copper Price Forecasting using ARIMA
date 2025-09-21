@@ -1,0 +1,59 @@
+# Copper Price Forecasting using ARIMA
+
+## 📌 Project Overview
+This repository contains a research paper and analysis on **forecasting copper prices** using the **ARIMA (Auto-Regressive Integrated Moving Average) model**.  
+Copper, being a critical industrial metal, has significant economic implications, and accurate forecasting is essential for stakeholders such as **investors, policymakers, and industry professionals**.
+
+The study leverages **historical copper price data (2010–2024)** to build an ARIMA model and forecast copper prices up to **July 2026**.  
+
+---
+
+## 🛠️ Tools & Methods Used
+- **ARIMA Model** (Auto-Regressive Integrated Moving Average)  
+- **Time Series Forecasting**  
+- **Statistical Metrics** for evaluation:  
+  - R² (Coefficient of Determination)  
+  - Mean Absolute Percentage Error (MAPE)  
+  - Mean Absolute Error (MAE)  
+
+---
+
+## 📂 Dataset
+- Source: **Investing.com (India)**  
+- Type: **Secondary Data**  
+- Frequency: **Monthly Copper Prices**  
+- Time Range: **June 2010 – June 2024**
+
+---
+
+## 📊 Key Findings
+- The selected model **ARIMA(10,1,10)** explained **97% of variance** in copper prices.  
+- Forecast values for copper prices were generated up to **July 2026**.  
+- Metrics show high accuracy:  
+  - R² ≈ 0.97  
+  - MAPE ≈ 4.01%  
+  - MAE ≈ 19.08  
+
+---
+
+## 📈 Forecast Highlights (Sample)
+| Month-Year | Forecasted Value |
+|------------|------------------|
+| Jul-24     | 841.29           |
+| Jan-25     | 835.16           |
+| Jul-25     | 881.63           |
+| Jan-26     | 893.50           |
+| Jul-26     | 923.92           |
+
+---
+
+## 📌 Conclusion
+- The ARIMA model provides **reliable forecasts** for copper prices, explaining ~97% of the variance.  
+- These predictions can serve as a **baseline** for decision-making in industries dependent on copper.  
+- However, external factors such as **global demand, policies, exchange rates, and supply constraints** must also be considered.  
+
+---
+
+👩‍💻 **Author**: Sneha B  
+📅 Research Conducted: 2024–2025  
+📑 Dataset Source: [Investing.com](https://www.investing.com/)  
